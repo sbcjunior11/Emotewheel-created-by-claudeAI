@@ -1,0 +1,91 @@
+# MiniMessage formatting. Placeholders: <emote> <player> <seconds> <slot> <price> <hint> ...
+prefix: "<#00E5FF><bold>Coconut</bold></#00E5FF><#34E8A0><bold>MC</bold></#34E8A0> <dark_gray>»</dark_gray> "
+
+generic:
+  no-permission: "<red>You don't have permission to do that."
+  players-only: "<red>Only players can use this."
+  unknown-emote: "<red>Unknown emote: <white><emote></white>."
+  unknown-player: "<red>Player <white><player></white> is not online."
+  data-loading: "<yellow>Your emote data is still loading – try again in a second."
+  reloaded: "<green>CoconutEmotes reloaded <gray>(<count> emotes)</gray>."
+
+play:
+  started: "<gray>Now playing <emote>"
+  actionbar: "<#00E5FF>♪ <emote> <dark_gray>| <gray>sneak or move to stop"
+  stopped: "<gray>Emote stopped."
+  locked: "<red>You haven't unlocked <emote><red> yet. <gray><hint>"
+  cooldown: "<yellow>Wait <white><seconds>s</white> before your next emote."
+  combat: "<red>You can't emote while in combat."
+  world: "<red>Emotes are disabled in this world."
+  state: "<red>You can't emote right now."
+  ground: "<red>Stand on solid ground to emote."
+  preview: "<gray>Previewing <emote><gray> <dark_gray>(only you can see the effects)"
+
+equip:
+  equipped: "<green>Equipped <emote><green> in slot <white><slot></white>."
+  unequipped: "<gray>Slot <white><slot></white> cleared."
+  bad-slot: "<red>Slot must be between 1 and 8."
+  not-owned: "<red>You don't own <emote><red>."
+
+unlock:
+  unlocked: "<#34E8A0>✦ Unlocked <emote><#34E8A0>!"
+  already: "<yellow><player> already owns <emote><yellow>."
+  given: "<green>Gave <emote><green> to <white><player></white>."
+  locked: "<green>Removed <emote><green> from <white><player></white>."
+  all: "<green>Updated <white><count></white> emotes for <white><player></white>."
+  purchase-confirm: "<yellow>Buy <emote><yellow> for <gold><price></gold>? <gray>Click it again within 8 seconds to confirm."
+  purchased: "<green>You bought <emote><green> for <gold><price></gold>."
+  not-enough: "<red>You need <gold><price></gold> to buy <emote><red>."
+  no-economy: "<red>No economy is available – ask staff how to unlock this emote."
+  not-purchasable: "<red><emote><red> can't be bought. <gray><hint>"
+  out-of-season: "<red><emote><red> is out of season. <gray><hint>"
+
+settings:
+  effects-on: "<green>You will see other players' emote effects."
+  effects-off: "<yellow>Other players' emote particles & holograms are now hidden."
+  sounds-on: "<green>Emote sounds enabled."
+  sounds-off: "<yellow>Emote sounds muted."
+
+gui:
+  slot-empty-name: "<dark_gray>Empty slot <white><slot>"
+  slot-empty-lore:
+    - "<gray>Open <white>/emote menu</white> to equip an emote here."
+  center-name: "<gradient:#00E5FF:#34E8A0><bold>CoconutMC Emotes</bold></gradient>"
+  center-lore:
+    - "<gray>Hover an emote for details."
+    - ""
+    - "<#00E5FF>Left-click <gray>play"
+    - "<#00E5FF>Right-click <gray>show details here"
+    - "<#00E5FF>Shift + Left <gray>preview (only you)"
+    - "<#00E5FF>Shift + Right <gray>unequip"
+  hint-wheel:
+    - "<#00E5FF>Left-click <gray>play"
+    - "<#00E5FF>Right-click <gray>details"
+    - "<#00E5FF>Shift+Left <gray>preview"
+    - "<#00E5FF>Shift+Right <gray>unequip"
+  hint-collection-owned:
+    - "<#00E5FF>Left-click <gray>equip to slot <slot>"
+    - "<#00E5FF>Right-click <gray>preview"
+  hint-collection-locked:
+    - "<#00E5FF>Left-click <gray>buy / see how to unlock"
+    - "<#00E5FF>Right-click <gray>preview"
+  status-equipped: "<#34E8A0>✔ Equipped"
+  status-owned: "<green>✔ Unlocked"
+  status-locked: "<red>✖ Locked <gray>— <hint>"
+  open-collection: "<#00E5FF>Emote Collection"
+  open-collection-lore: ["<gray>Browse and equip all emotes."]
+  stop-name: "<red>Stop emote"
+  stop-lore: ["<gray>Cancel your current emote."]
+  fx-name-on: "<#00E5FF>Other players' effects: <green>ON"
+  fx-name-off: "<#00E5FF>Other players' effects: <red>OFF"
+  fx-lore: ["<gray>Click to toggle particles and", "<gray>holograms from other players."]
+  snd-name-on: "<#00E5FF>Emote sounds: <green>ON"
+  snd-name-off: "<#00E5FF>Emote sounds: <red>OFF"
+  snd-lore: ["<gray>Click to toggle emote sounds."]
+  target-name: "<#00E5FF>Wheel slot <slot>"
+  target-lore-selected: "<#34E8A0>▶ Target slot for the next equip"
+  target-lore: "<gray>Left-click to target · <white>Shift+Right</white> to clear"
+  prev: "<#00E5FF>Previous page"
+  next: "<#00E5FF>Next page"
+  back: "<#00E5FF>Back to the wheel"
+  page: "<gray>Page <white><page></white>/<white><pages></white>"

@@ -1,0 +1,136 @@
+# ═══════════════════════════════════════════════════════════════
+#  CoconutMC emotes
+#  id (the key) is also the animation script name and the texture name.
+#
+#  rarity:    common | rare | epic | legendary
+#  duration:  ticks (20 = 1 s)
+#  sound:     false = this emote is silent
+#  particles: density multiplier for this emote only
+#  start-sound / end-sound: optional sound keys, e.g. "coconutmc:emote.legendary"
+#
+#  unlock:  an emote is owned if ANY of these is true:
+#    free: true                 – everybody
+#    permission: "node"         – holding the node (rank reward). Default node is
+#                                 coconutmc.emote.access.<id>
+#    already unlocked           – via price, advancement, /emote give|unlock
+#  and can be obtained through:
+#    price: 2500                – bought with Vault currency
+#    advancement: "minecraft:story/mine_diamond"  – auto-unlock on completion
+#    event: "anniversary"       – label only; hand out with /emote give
+#    season: {from: "06-01", to: "08-31"}  – price / advancement only work in this window
+#    hint: "text"               – shown in the tooltip instead of the generated text
+# ═══════════════════════════════════════════════════════════════
+emotes:
+  coconut_wave:
+    name: "<gradient:#00E5FF:#34E8A0>Coconut Wave</gradient>"
+    description: ["A friendly tropical greeting."]
+    rarity: common
+    duration: 80
+    unlock: {free: true}
+
+  coconut_dance:
+    name: "<gradient:#00E5FF:#34E8A0>Coconut Dance</gradient>"
+    description: ["A fun tropical dance.", "Grab the beat!"]
+    rarity: common
+    duration: 120
+    unlock: {free: true}
+
+  island_vibes:
+    name: "<gradient:#34E8A0:#00E5FF>Island Vibes</gradient>"
+    description: ["Relaxed, island-inspired sway", "under drifting petals."]
+    rarity: common
+    duration: 140
+    unlock: {free: true}
+
+  coconut_flex:
+    name: "<gradient:#3D7BFF:#00E5FF>Coconut Flex</gradient>"
+    description: ["A stylish victory pose."]
+    rarity: rare
+    duration: 70
+    unlock: {free: true}
+
+  tropical_spin:
+    name: "<gradient:#3D7BFF:#34E8A0>Tropical Spin</gradient>"
+    description: ["A smooth, spiralling spin."]
+    rarity: rare
+    duration: 60
+    unlock: {free: true}
+
+  surfs_up:
+    name: "<gradient:#00E5FF:#3D7BFF>Surf's Up</gradient>"
+    description: ["Hang ten! Ride a hologram", "wave on a neon board."]
+    rarity: rare
+    duration: 120
+    unlock: {free: true}
+
+  coconut_laugh:
+    name: "<gradient:#00E5FF:#FFFFFF>Coconut Laugh</gradient>"
+    description: ["A hearty, head-shaking laugh."]
+    rarity: common
+    duration: 80
+    unlock: {free: true}
+
+  island_king:
+    name: "<gradient:#B04DFF:#FFC933>Island King</gradient>"
+    description: ["A royal victory pose", "beneath a spinning crown."]
+    rarity: epic
+    duration: 100
+    unlock: {free: true}
+
+  # ── Unlockable ────────────────────────────────────────────────
+  neon_shuffle:
+    name: "<gradient:#00E5FF:#B04DFF>Neon Shuffle</gradient>"
+    description: ["A futuristic dance on", "a glowing floor grid."]
+    rarity: rare
+    duration: 120
+    unlock: {price: 2500}                       # currency
+
+  hologram_pose:
+    name: "<gradient:#00E5FF:#B04DFF>Hologram Pose</gradient>"
+    description: ["Holographic clones orbit you", "while a scanner sweeps by."]
+    rarity: epic
+    duration: 140
+    unlock: {permission: "coconutmc.rank.vip", hint: "VIP rank reward"}   # rank
+
+  coconut_drop:
+    name: "<gradient:#C58A4A:#34E8A0>Coconut Drop</gradient>"
+    description: ["A coconut falls from the sky.", "Bonk! Celebrate!"]
+    rarity: rare
+    duration: 100
+    unlock: {price: 1500, event: "summer-splash", season: {from: "06-01", to: "08-31"}}   # seasonal
+
+  cyber_wave:
+    name: "<gradient:#00E5FF:#FFFFFF>Cyber Wave</gradient>"
+    description: ["A glitching, glowing hello", "with expanding shockwaves."]
+    rarity: rare
+    duration: 90
+    unlock: {advancement: "minecraft:story/enter_the_nether", hint: "Achievement: We Need to Go Deeper"}
+
+  paradise_aura:
+    name: "<gradient:#34E8A0:#FF7AB8>Paradise Aura</gradient>"
+    description: ["A tropical particle aura of", "petals and light."]
+    rarity: epic
+    duration: 160
+    unlock: {permission: "coconutmc.rank.mvp", hint: "MVP rank reward"}
+
+  victory_burst:
+    name: "<gradient:#B04DFF:#FFC933>Victory Burst</gradient>"
+    description: ["Charge up, then explode into", "a celebratory particle burst."]
+    rarity: epic
+    duration: 60
+    unlock: {price: 7500}
+
+  moonwalk:
+    name: "<gradient:#3D7BFF:#FFFFFF>Moonwalk</gradient>"
+    description: ["Glide smoothly backwards", "with a glittering trail."]
+    rarity: rare
+    duration: 100
+    unlock: {advancement: "minecraft:adventure/sleep_in_bed", hint: "Achievement: Sweet Dreams"}
+
+  legendary_coconut:
+    name: "<gradient:#FFC933:#FFF3B0><bold>Legendary Coconut</bold></gradient>"
+    description: ["The golden coconut ascends,", "crowned by orbiting light."]
+    rarity: legendary
+    duration: 200
+    particles: 1.0
+    unlock: {event: "anniversary", hint: "Special event reward"}   # /emote give <player> legendary_coconut

@@ -1,0 +1,46 @@
+name: CoconutEmotes
+version: '${project.version}'
+main: net.coconutmc.emotes.CoconutEmotes
+api-version: '26.3'
+description: CoconutMC futuristic emote wheel - Tropical Soul. Futuristic Style. Unlimited Vibes.
+author: CoconutMC
+softdepend: [Vault]
+
+commands:
+  emote:
+    description: Open the CoconutMC emote wheel
+    usage: /<command> [menu|equip|unequip|preview|play|stop|toggle|list|reload|give|unlock|lock]
+    aliases: [emotes, cemote]
+    permission: coconutmc.emote.use
+
+permissions:
+  coconutmc.emote.use:
+    description: Open the wheel and play emotes you own
+    default: true
+  coconutmc.emote.admin:
+    description: reload / give / unlock / lock
+    default: op
+  coconutmc.emote.all:
+    description: Own every emote (useful for staff and testing)
+    default: op
+  coconutmc.emote.bypass.cooldown:
+    description: Ignore emote cooldowns
+    default: op
+  coconutmc.emote.bypass.combat:
+    description: Emote while in combat
+    default: op
+  coconutmc.emote.bypass.world:
+    description: Emote in worlds listed in disabled-worlds
+    default: op
+  coconutmc.emote.access.*:
+    description: Own every emote through the per-emote permission nodes
+    default: false
+    children:
+      coconutmc.emote.access.neon_shuffle: true
+      coconutmc.emote.access.hologram_pose: true
+      coconutmc.emote.access.coconut_drop: true
+      coconutmc.emote.access.cyber_wave: true
+      coconutmc.emote.access.paradise_aura: true
+      coconutmc.emote.access.victory_burst: true
+      coconutmc.emote.access.moonwalk: true
+      coconutmc.emote.access.legendary_coconut: true

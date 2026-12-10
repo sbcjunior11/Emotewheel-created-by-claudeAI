@@ -1,0 +1,81 @@
+# ═══════════════════════════════════════════════════════════════
+#  CoconutMC Emote Wheel – main configuration
+#  Tropical Soul. Futuristic Style. Unlimited Vibes.
+#  Emote definitions live in emotes.yml, texts in messages.yml.
+#  /emote reload applies changes without a restart.
+# ═══════════════════════════════════════════════════════════════
+
+storage:
+  file: "data.db"          # SQLite file inside the plugin folder
+  autosave-minutes: 5      # dirty player data is flushed this often (async)
+
+# ── Resource pack ──────────────────────────────────────────────
+# Upload CoconutMC-ResourcePack.zip somewhere public, put the URL + SHA-1 here.
+# (tools/build_pack.py prints the SHA-1.)  You can also use server.properties instead.
+resource-pack:
+  send-on-join: false
+  url: ""
+  sha1: ""
+  required: false
+  prompt: "<#00E5FF>CoconutMC</#00E5FF> <gray>needs its resource pack for the emote wheel textures."
+
+# ── How players open the wheel (vanilla clients) ───────────────
+# A server plugin cannot read the 'G' key. Vanilla-compatible triggers:
+triggers:
+  swap-hand-sneak: true    # Sneak + press the Swap-Hands key (default F)
+# Plus: /emote   (alias /emotes)   – and the companion mod below for a real 'G' keybind.
+
+# ── Companion client mod (optional) ────────────────────────────
+# Plugin-message channel "coconutmc:emotes". See docs/COMPANION_MOD_PROTOCOL.md.
+companion:
+  enabled: true
+  suggested-key: "G"       # sent to the mod, which uses it as its default keybind
+
+# ── Emote behaviour ────────────────────────────────────────────
+emotes:
+  cooldown-seconds: 3      # default cooldown after an emote starts
+  rarity-cooldowns:        # optional per-rarity override (seconds)
+    common: 3
+    rare: 5
+    epic: 10
+    legendary: 30
+  require-on-ground: true
+  rotate-player: true      # let emotes turn the player's camera (spin / shuffle / head shake)
+  cancel-on:
+    move: true             # walking away cancels the emote (moonwalk is exempt)
+    sneak: true
+    damage: true
+    interact: true
+    teleport: true
+  move-threshold: 0.6      # blocks of horizontal drift before 'move' cancels
+  preview-seconds: 6       # /emote preview and shift-click are capped to this
+  disabled-worlds: []      # e.g. ["world_nether", "minigames"]
+  disable-in-combat: true
+  combat-seconds: 10
+  combat-include-mobs: true
+
+# ── Visuals / performance guard-rails ──────────────────────────
+visuals:
+  particle-density: 1.0            # 0.0 – 2.0, multiplies every particle count
+  view-distance: 32                # players further away than this get no effects
+  max-particles-per-tick-per-emote: 80
+  max-particles-per-tick-global: 600   # hard cap across ALL running emotes
+  sounds-enabled: true
+  sound-volume: 1.0
+
+# ── Unlocks ────────────────────────────────────────────────────
+unlocks:
+  announce: true                   # chat message + chime on new unlocks
+  use-vault: true                  # emotes with 'price' are bought through Vault
+
+# Emotes equipped for brand-new players (only equipped if the player owns them)
+defaults:
+  equipped:
+    - coconut_wave
+    - coconut_dance
+    - island_vibes
+    - coconut_flex
+    - tropical_spin
+    - surfs_up
+    - coconut_laugh
+    - island_king
